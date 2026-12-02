@@ -5,6 +5,54 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Ruiying develops smart vending machines, commercial entertainment equipment and self-service solutions for global OEM / ODM buyers." />
     <title>Ruiying — Commercial Equipment OEM / ODM</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ruiying" />
+    <!-- Brand entity + site-level schema. The hub pages had no JSON-LD at all, which Bing's
+         URL Inspection reported as "No Markup found". Kept in the baseline template so all four
+         hub routes inherit it; build.mjs only overrides title / description / canonical / og:url. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://gzruiying.com/#organization",
+        "name": "Guangzhou Ruiying Electronic Equipment Co., Ltd.",
+        "alternateName": "Ruiying",
+        "url": "https://gzruiying.com/",
+        "logo": "https://gzruiying.com/assets/images/logo-ruiying.jpg",
+        "image": "https://gzruiying.com/assets/images/logo-ruiying.jpg",
+        "description": "Guangzhou-based supplier of smart vending machines, popcorn and ice cream equipment, perfume and flower vending machines, VR and commercial entertainment equipment for OEM / ODM buyers worldwide.",
+        "email": "quinn@gzruiying.com",
+        "telephone": "+86 198 0203 8683",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1 Hengjun Avenue, Lingbian Village, Shiqi Town, Panyu District",
+          "addressLocality": "Guangzhou",
+          "addressRegion": "Guangdong",
+          "addressCountry": "CN"
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            "email": "quinn@gzruiying.com",
+            "telephone": "+86 198 0203 8683",
+            "availableLanguage": ["en", "zh"],
+            "areaServed": "Worldwide"
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://gzruiying.com/#website",
+        "url": "https://gzruiying.com/",
+        "name": "Ruiying",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://gzruiying.com/#organization" }
+      }
+    </script>
     <script type="module" crossorigin src="/assets/index-Cp4QduQO.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-BJjvpmbp.css">
   </head>
