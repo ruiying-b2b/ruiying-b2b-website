@@ -5,6 +5,6 @@
   "type": "module",
   "description": "Ruiying B2B 独立站，产品数据由 Pages CMS 维护，构建时注入静态页面",
   "scripts": {
-    "build": "node build.mjs"
+    "build": "node build.mjs && node scripts/homepage-copy.mjs"
   }
 }
