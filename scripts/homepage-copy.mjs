@@ -24,7 +24,7 @@ const HOME = join(ROOT, 'index.html');
 
 const OLD_TITLE = 'Ruiying — Commercial Equipment OEM / ODM';
 const NEW_TITLE = 'Automatic Vending Machine Supplier in China | Ruiying';
-const NEW_H1 = 'Automatic Vending Machines for Global Businesses';
+const NEW_H1 = 'Automatic Vending Machines for Global Buyers';
 
 const OLD_DESC =
   'Ruiying develops smart vending machines, commercial entertainment equipment and self-service solutions for global OEM / ODM buyers.';
@@ -110,6 +110,97 @@ const RULES = [
     replace: 'Standalone operation; 4G module included for remote monitoring.',
     scope: 'all',
     expect: 4,
+  },
+  // ---- Visible copy inside the React bundle (dist/assets/index-*.js) ----
+  // The prerendered HTML is only what crawlers read; a browser replaces it with
+  // the React render. These literals carry the same positioning rules.
+  {
+    label: 'hero eyebrow label',
+    find: 'RUIYING · OEM / ODM · CHINA SUPPLY CHAIN',
+    replace: 'RUIYING · AUTOMATIC VENDING MACHINES · GUANGZHOU',
+    scope: 'all',
+    expect: 1,
+  },
+  {
+    label: 'hero H1 line 1',
+    find: 'Commercial equipment,',
+    replace: 'Automatic Vending Machines',
+    scope: 'all',
+    expect: 1,
+  },
+  {
+    label: 'hero H1 line 2',
+    find: 'built for real business.',
+    replace: 'for Global Buyers',
+    scope: 'all',
+    expect: 1,
+  },
+  {
+    label: 'hero paragraph',
+    find: 'Ruiying develops smart vending machines and commercial entertainment equipment for global buyers — from product definition and engineering to production delivery.',
+    replace:
+      'Ruiying supplies automatic vending machines and self-service commercial equipment to distributors, vending operators and project buyers worldwide.',
+    scope: 'all',
+    expect: 1,
+  },
+  {
+    label: 'strengths card title (was "Manufacturing coordination")',
+    find: 'Manufacturing coordination',
+    replace: 'Configured for your market',
+    scope: 'all',
+    expect: 1,
+  },
+  {
+    label: 'strengths card body',
+    find: 'Clear milestones connect sampling, validation and volume production.',
+    replace:
+      'Voltage, payment terminal, interface language and branding are set for your destination market.',
+    scope: 'all',
+    expect: 1,
+  },
+  {
+    label: 'supply-chain sentence on home',
+    find: 'For buyers across the United States, Europe, Mexico and the Middle East, we bring supply-chain capability into product definition from day one.',
+    replace:
+      'For buyers across the United States, Europe, Mexico and the Middle East, every project starts with the destination market in mind.',
+    scope: 'all',
+    expect: 1,
+  },
+  {
+    label: 'engineering and manufacturing capability (2 places)',
+    find: 'Ruiying engineering and manufacturing capability',
+    replace: 'Ruiying equipment and customization capability',
+    scope: 'all',
+    expect: 2,
+  },
+  {
+    label: 'section eyebrow "Connecting product and supply chain"',
+    find: 'Connecting product and supply chain',
+    replace: 'Connecting product and market',
+    scope: 'all',
+    expect: 1,
+  },
+  {
+    label: 'supply-chain headline',
+    find: 'Turn China supply-chain efficiency into your product advantage.',
+    replace: 'Build the machine your market actually needs.',
+    scope: 'all',
+    expect: 1,
+  },
+  {
+    label: 'about page: China OEM / ODM manufacturing paragraph',
+    find: 'For commercial customers looking for China OEM / ODM manufacturing, we coordinate product concept, industrial design and manufacturing delivery. Our product directions include food and treat equipment, smart vending machines, phone case printers, claw machines and VR simulation equipment.',
+    replace:
+      'For commercial buyers looking for OEM / ODM supply, we handle product concept, industrial design, customization and delivery. Our product directions include food and treat equipment, smart vending machines, phone case printers, claw machines and VR simulation equipment.',
+    scope: 'all',
+    expect: 1,
+  },
+  {
+    label: 'contact block label (says "Factory address", company is a supplier)',
+    find: 'Factory address',
+    replace: 'Address',
+    scope: 'all',
+    expect: 1,
   },
   {
     label: 'PR30: hand-written meta description (build truncation left it mid-sentence)',
