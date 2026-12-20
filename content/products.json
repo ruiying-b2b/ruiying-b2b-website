@@ -11,8 +11,8 @@
       "Voltage / power: 220V / 110V · 2000W",
       "Weight: 230 kg",
       "Capacity: 4 kg corn, 100 cups per batch",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
-      "Connectivity: remote monitoring supported",
       "Warranty: 12 months"
     ],
     "gallery": [
@@ -34,8 +34,8 @@
       "Weight: 69 kg",
       "Flavor options: 2 flavors",
       "Production time: 100 s per batch",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
-      "Connectivity: remote monitoring supported",
       "Warranty: 12 months"
     ],
     "gallery": [
@@ -55,7 +55,7 @@
       "Voltage / power: 220V / 110V · 200–1500W",
       "Options: 1 ice cream base + 3 jams + 3 toppings",
       "Screen: 21.5-inch touch screen",
-      "Connectivity: 4G, mobile app back office, remote start / stop and restart",
+      "Connectivity: Wi-Fi / 4G, mobile app back office, remote start / stop and restart",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ]
@@ -73,7 +73,7 @@
       "Weight: 300 kg",
       "Capacity: over 200 cups per refill",
       "Screen: 27-inch touch screen",
-      "Connectivity: remote monitoring supported",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ]
@@ -86,8 +86,10 @@
     "image": "/assets/images/products/protein-ptm-112-main.webp",
     "copy": "Six ingredient hoppers and a 21-inch ordering screen for gyms, hotels and health-focused venues.",
     "specs": [
+      "Voltage: 110V / 220V",
+      "Capacity: 150 cups per refill",
       "Screen: 21.5-inch touch screen",
-      "Connectivity: remote monitoring supported",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ]
@@ -102,9 +104,9 @@
     "specs": [
       "Dimensions: 1950 × 1100 × 900 mm",
       "Voltage: 110–240V",
-      "Screen: 21.5-inch touch screen",
       "Cup size: 14 oz paper cups, dual-barrel cup dropping",
-      "Connectivity: 4G / Wi-Fi",
+      "Screen: 32-inch touch screen",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ]
@@ -117,8 +119,10 @@
     "image": "/assets/images/products/coffee-cfm-r02-white-v2.webp",
     "copy": "A self-service coffee solution for offices, malls, hotels, transport hubs and other commercial spaces.",
     "specs": [
+      "Voltage: 110V / 220V",
+      "Capacity: 150 cups per refill",
       "Screen: 21.5-inch touch screen",
-      "Connectivity: remote monitoring supported",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ]
@@ -131,7 +135,9 @@
     "image": "/assets/images/products/cotton-candy-cm-r306-main.webp",
     "copy": "Fast cotton candy production with flavor and pattern choices, automatic cleaning and remote management.",
     "specs": [
-      "Connectivity: remote monitoring supported",
+      "Voltage: 110V / 220V",
+      "Capacity: 200 cotton candy servings per fill",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ]
@@ -147,7 +153,7 @@
       "Dimensions: 1380 × 726 × 2089 mm",
       "Voltage / power: AC 110V / 220V 50Hz, 350–2700W",
       "Weight: 210 kg",
-      "Connectivity: remote monitoring supported",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ]
@@ -164,7 +170,7 @@
       "Voltage / power: AC 110V / 220V 50Hz, 950W",
       "Compartments: 13",
       "Screen: 15.6-inch touch screen",
-      "Connectivity: remote monitoring supported",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ]
@@ -182,7 +188,7 @@
       "Weight: 25 kg",
       "Capacity: 5 × 100 ml perfume bottles",
       "Screen: 10.1-inch touch screen",
-      "Connectivity: remote monitoring supported",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ]
@@ -195,10 +201,11 @@
     "image": "/assets/images/products/smart-vending-2-main.webp",
     "copy": "Flexible channels and product configurations with smart temperature control and remote management.",
     "specs": [
+      "Dimensions: 1047 × 2320 × 850 mm",
       "Voltage / power: AC 110V / 220V 50Hz, 1100W",
       "Shelves: 6 tiers, 540 items total",
       "Screen: 21.5-inch touch screen",
-      "Connectivity: remote monitoring supported",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ]
@@ -215,7 +222,7 @@
       "Voltage / power: AC 110V / 220V 50Hz, 550W",
       "Shelves: 6 tiers, 300 items total",
       "Screen: 21.5-inch touch screen",
-      "Connectivity: remote monitoring supported",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ]
@@ -232,7 +239,7 @@
       "Voltage / power: AC 110V / 220V 50Hz, 550W",
       "Shelves: 6 tiers, 270 items total, with lifting elevator",
       "Screen: 21.5-inch touch screen",
-      "Connectivity: remote monitoring supported",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ]
@@ -245,7 +252,7 @@
     "image": "/assets/images/products/new/doll-dm-r23-main.webp",
     "copy": "For malls, indoor amusement parks, arcades and entertainment centers, with configurable appearance, language and payment setup.",
     "specs": [
-      "Connectivity: remote monitoring supported",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ],
@@ -262,7 +269,7 @@
     "image": "/assets/images/products/new/vr-space-wheel-main.webp",
     "copy": "An interactive VR experience for malls, commercial amusement parks and indoor entertainment venues.",
     "specs": [
-      "Connectivity: remote monitoring supported",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ],
@@ -279,7 +286,9 @@
     "image": "/assets/images/products/new/phone-case-printer-main.webp",
     "copy": "Print customized phone cases on demand for malls, hotels, amusement venues, universities and branded stores.",
     "specs": [
-      "Connectivity: remote monitoring supported",
+      "Voltage: 110V / 220V",
+      "Print time: 90 s per case",
+      "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
     ],
