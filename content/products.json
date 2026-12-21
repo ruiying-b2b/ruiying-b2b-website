@@ -188,6 +188,11 @@
       "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
+    ],
+    "gallery": [
+      "/assets/images/products/cotton-candy-cm-r304-g1.webp",
+      "/assets/images/products/cotton-candy-cm-r304-g2.webp",
+      "/assets/images/products/cotton-candy-cm-r304-g3.webp"
     ]
   },
   {
@@ -205,6 +210,10 @@
       "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
+    ],
+    "gallery": [
+      "/assets/images/products/flower-rf-01-g1.webp",
+      "/assets/images/products/flower-rf-01-g2.webp"
     ]
   },
   {
