@@ -1,0 +1,74 @@
+name: Apply gallery mapping
+
+# 一次性：把产品图集路径写进 content/products.json（图已由 import-gallery 提交进仓库）。
+# 仓库写入通道只能传文本，这个 13KB 的 JSON 由 Actions 直接改远端文件，避免手抄出错。
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/apply-gallery.yml'
+
+concurrency:
+  group: apply-gallery
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Write gallery paths
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+
+          def G(*n):
+              return ['/assets/images/products/' + x + '.webp' for x in n]
+
+          plan = {
+              'CFM-R02': G('coffee-cfm-r02-g1', 'coffee-cfm-r02-g2', 'coffee-cfm-r02-g3', 'coffee-cfm-r02-g4'),
+              'CM-R306': G('cotton-candy-cm-r306-g1', 'cotton-candy-cm-r306-g2', 'cotton-candy-cm-r306-g3'),
+              'ICM-R004': G('icecream-icm-r004-g1', 'icecream-icm-r004-g2', 'icecream-icm-r004-g3'),
+              'ICM-R002': G('icecream-icm-r002-g1', 'icecream-icm-r002-g2'),
+              'PTM-112': G('protein-ptm-112-g1', 'protein-ptm-112-g2'),
+              'PTM-300': G('protein-ptm-300-g1'),
+              'RP-01': G('perfume-rp-01-g1'),
+              'RV-01': G('snack-rv-01-g1'),
+              'RV-02': G('vending-rv-02-g1', 'vending-rv-02-g2'),
+              'RV-03': G('custom-rv-03-g1', 'custom-rv-03-g2', 'custom-rv-03-g3'),
+              'PR30': G('popcorn-pr30-g1', 'popcorn-pr30-g2', 'popcorn-pr30-g3'),
+          }
+
+          p = 'content/products.json'
+          d = json.load(open(p))
+          for it in d:
+              code = it['model'].split('/')[-1].strip()
+              if code in plan:
+                  if code == 'PR30':
+                      it['gallery'] = (it.get('gallery') or []) + plan[code]
+                  else:
+                      it['gallery'] = plan[code]
+          json.dump(d, open(p, 'w'), ensure_ascii=False, indent=2)
+          print('图集路径已写入')
+          PY
+
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content/products.json
+          if git diff --cached --quiet; then echo "无变更，跳过"; exit 0; fi
+          git commit -m "feat(content): 11 个产品补产品图集（共 25 张）"
+          git push
+
+      - name: Trigger Pages deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main || echo "未能自动触发，等下一次推送"
