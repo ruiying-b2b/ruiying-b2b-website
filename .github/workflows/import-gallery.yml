@@ -18,18 +18,27 @@ permissions:
 jobs:
   import:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
-      - name: Download gallery webp (parallel)
+      - name: Download gallery webp
         run: |
-          set -euo pipefail
+          set -uo pipefail
           dir="$PWD/site/assets/images/products"
           mkdir -p "$dir"
           cat > /tmp/get.sh <<'SH'
           #!/bin/bash
-          curl -fsSL --connect-timeout 10 --max-time 45 --retry 1 --retry-delay 2 "$1" -o "$2"
+          url="$1"; out="$2"
+          if [ -s "$out" ] && [ "$(head -c 4 "$out" 2>/dev/null)" = "RIFF" ]; then exit 0; fi
+          for i in 1 2 3 4; do
+            if curl -fsSL --connect-timeout 15 --max-time 60 --retry 2 --retry-delay 2 --retry-all-errors "$url" -o "$out"; then
+              if [ "$(head -c 4 "$out" 2>/dev/null)" = "RIFF" ] && [ "$(stat -c%s "$out")" -gt 15000 ]; then exit 0; fi
+            fi
+            sleep $((i*3))
+          done
+          echo "FAILED $url"
+          exit 1
           SH
           chmod +x /tmp/get.sh
           cat > /tmp/list.txt <<'LIST'
@@ -64,22 +73,23 @@ jobs:
           https://aka.doubaocdn.com/s/EgNVYO6k3Y cotton-candy-cm-r304-g2.webp
           https://aka.doubaocdn.com/s/zgFGYJTswG cotton-candy-cm-r304-g3.webp
           LIST
-          awk '{print $1, "'"$dir"'/"$2}' /tmp/list.txt | xargs -n2 -P 10 /tmp/get.sh
+          awk '{print $1, "'"$dir"'/"$2}' /tmp/list.txt | xargs -n2 -P 8 /tmp/get.sh || true
 
       - name: Verify webp payload
         run: |
           set -euo pipefail
           dir=site/assets/images/products
-          expected=$(wc -l < /tmp/list.txt)
-          n=0
-          for f in "$dir"/*-g*.webp; do
-            head -c 4 "$f" | grep -q RIFF || { echo "不是合法 webp：$f"; exit 1; }
+          missing=0; total=0
+          while read -r url name; do
+            total=$((total+1))
+            f="$dir/$name"
+            if [ ! -s "$f" ]; then echo "缺失：$name"; missing=$((missing+1)); continue; fi
+            head -c 4 "$f" | grep -q RIFF || { echo "不是合法 webp：$name"; missing=$((missing+1)); continue; }
             size=$(stat -c%s "$f")
-            [ "$size" -gt 15000 ] || { echo "文件过小：$f $size"; exit 1; }
-            n=$((n+1))
-          done
-          echo "校验通过：${n} 张（清单 ${expected} 条）"
-          [ "$n" -eq "$expected" ] || { echo "数量不对：$n != $expected"; exit 1; }
+            [ "$size" -gt 15000 ] || { echo "文件过小：$name $size"; missing=$((missing+1)); }
+          done < /tmp/list.txt
+          echo "清单 ${total} 条，缺失/异常 ${missing} 条"
+          [ "$missing" -eq 0 ] || { echo "下载未全部完成"; exit 1; }
 
       - name: Commit gallery images
         run: |
