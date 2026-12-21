@@ -58,6 +58,11 @@ jobs:
           https://aka.doubaocdn.com/s/TRKyxgqbvW custom-rv-03-g1.webp
           https://aka.doubaocdn.com/s/vIMVPGrvE5 custom-rv-03-g2.webp
           https://aka.doubaocdn.com/s/yoCjaNvaKI custom-rv-03-g3.webp
+          https://aka.doubaocdn.com/s/qT7DyWEvDr flower-rf-01-g1.webp
+          https://aka.doubaocdn.com/s/lDRxC60JwJ flower-rf-01-g2.webp
+          https://aka.doubaocdn.com/s/nYVOK0s3Uj cotton-candy-cm-r304-g1.webp
+          https://aka.doubaocdn.com/s/EgNVYO6k3Y cotton-candy-cm-r304-g2.webp
+          https://aka.doubaocdn.com/s/zgFGYJTswG cotton-candy-cm-r304-g3.webp
           LIST
           awk '{print $1, "'"$dir"'/"$2}' /tmp/list.txt | xargs -n2 -P 10 /tmp/get.sh
 
@@ -65,6 +70,7 @@ jobs:
         run: |
           set -euo pipefail
           dir=site/assets/images/products
+          expected=$(wc -l < /tmp/list.txt)
           n=0
           for f in "$dir"/*-g*.webp; do
             head -c 4 "$f" | grep -q RIFF || { echo "不是合法 webp：$f"; exit 1; }
@@ -72,8 +78,8 @@ jobs:
             [ "$size" -gt 15000 ] || { echo "文件过小：$f $size"; exit 1; }
             n=$((n+1))
           done
-          echo "校验通过：$n 张"
-          [ "$n" -eq 25 ] || { echo "数量不对：$n != 25"; exit 1; }
+          echo "校验通过：${n} 张（清单 ${expected} 条）"
+          [ "$n" -eq "$expected" ] || { echo "数量不对：$n != $expected"; exit 1; }
 
       - name: Commit gallery images
         run: |
@@ -82,5 +88,5 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add site/assets/images/products/*-g*.webp
           if git diff --cached --quiet; then echo "无新增文件，跳过提交"; exit 0; fi
-          git commit -m "feat(assets): 导入 11 个型号共 25 张产品图集（webp，长边 1200）"
+          git commit -m "feat(assets): 导入产品图集（webp，长边 1200）"
           git push
