@@ -18,7 +18,10 @@
     "gallery": [
       "/assets/images/products/img-mu6gglg0-2f853e84.webp",
       "/assets/images/products/微信图片_2026-09-18_170503_771.webp",
-      "/assets/images/products/微信图片_2026-09-18_170506_650.webp"
+      "/assets/images/products/微信图片_2026-09-18_170506_650.webp",
+      "/assets/images/products/popcorn-pr30-g1.webp",
+      "/assets/images/products/popcorn-pr30-g2.webp",
+      "/assets/images/products/popcorn-pr30-g3.webp"
     ]
   },
   {
@@ -60,6 +63,10 @@
       "Connectivity: Wi-Fi / 4G, mobile app back office, remote start / stop and restart",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
+    ],
+    "gallery": [
+      "/assets/images/products/icecream-icm-r002-g1.webp",
+      "/assets/images/products/icecream-icm-r002-g2.webp"
     ]
   },
   {
@@ -78,6 +85,11 @@
       "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
+    ],
+    "gallery": [
+      "/assets/images/products/icecream-icm-r004-g1.webp",
+      "/assets/images/products/icecream-icm-r004-g2.webp",
+      "/assets/images/products/icecream-icm-r004-g3.webp"
     ]
   },
   {
@@ -94,6 +106,10 @@
       "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
+    ],
+    "gallery": [
+      "/assets/images/products/protein-ptm-112-g1.webp",
+      "/assets/images/products/protein-ptm-112-g2.webp"
     ]
   },
   {
@@ -111,6 +127,9 @@
       "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
+    ],
+    "gallery": [
+      "/assets/images/products/protein-ptm-300-g1.webp"
     ]
   },
   {
@@ -127,6 +146,12 @@
       "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
+    ],
+    "gallery": [
+      "/assets/images/products/coffee-cfm-r02-g1.webp",
+      "/assets/images/products/coffee-cfm-r02-g2.webp",
+      "/assets/images/products/coffee-cfm-r02-g3.webp",
+      "/assets/images/products/coffee-cfm-r02-g4.webp"
     ]
   },
   {
@@ -142,6 +167,11 @@
       "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
+    ],
+    "gallery": [
+      "/assets/images/products/cotton-candy-cm-r306-g1.webp",
+      "/assets/images/products/cotton-candy-cm-r306-g2.webp",
+      "/assets/images/products/cotton-candy-cm-r306-g3.webp"
     ]
   },
   {
@@ -193,6 +223,9 @@
       "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
+    ],
+    "gallery": [
+      "/assets/images/products/perfume-rp-01-g1.webp"
     ]
   },
   {
@@ -210,6 +243,9 @@
       "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
+    ],
+    "gallery": [
+      "/assets/images/products/snack-rv-01-g1.webp"
     ]
   },
   {
@@ -227,6 +263,10 @@
       "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
+    ],
+    "gallery": [
+      "/assets/images/products/vending-rv-02-g1.webp",
+      "/assets/images/products/vending-rv-02-g2.webp"
     ]
   },
   {
@@ -244,6 +284,11 @@
       "Connectivity: Wi-Fi / 4G",
       "Payment: coin / bill acceptor, card reader, QR code",
       "Warranty: 12 months"
+    ],
+    "gallery": [
+      "/assets/images/products/custom-rv-03-g1.webp",
+      "/assets/images/products/custom-rv-03-g2.webp",
+      "/assets/images/products/custom-rv-03-g3.webp"
     ]
   },
   {
